@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flour Mill | పిండి మిల్లు</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #fff8e9;
+  text-align: center;
+  margin: 0;
+  color: #543515;
+}
+header {
+  background: #704214;
+  color: white;
+  padding: 30px;
+}
+button {
+  padding: 12px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #e8b75e;
+  font-size: 16px;
+}
+section { padding: 30px 15px; }
+.product {
+  background: white;
+  padding: 20px;
+  margin: 12px auto;
+  max-width: 300px;
+  border-radius: 12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1 id="brand">Our Flour Mill</h1>
+<p id="tagline">Freshness You Can Trust</p>
+</header>
+
+<button onclick="changeLanguage('en')">English</button>
+<button onclick="changeLanguage('te')">తెలుగు</button>
+
+<section>
+<h2 id="welcome">Welcome to Our Flour Mill</h2>
+<p id="description">Fresh and quality flour for every family.</p>
+</section>
+
+<section>
+<h2 id="products">Our Products</h2>
+
+<div class="product" id="wheat">Wheat Flour</div>
+<div class="product" id="rice">Rice Flour</div>
+<div class="product" id="millet">Millet Flour</div>
+</section>
+
+<section>
+<h2 id="contact">Contact Us</h2>
+<p>Phone: Add your number</p>
+<p>Address: Add your location</p>
+</section>
+
+<script>
+function changeLanguage(lang) {
+  const text = {
+    en: [
+      "Our Flour Mill",
+      "Freshness You Can Trust",
+      "Welcome to Our Flour Mill",
+      "Fresh and quality flour for every family.",
+      "Our Products",
+      "Wheat Flour",
+      "Rice Flour",
+      "Millet Flour",
+      "Contact Us"
+    ],
+    te: [
+      "మా పిండి మిల్లు",
+      "నమ్మకమైన నాణ్యత - తాజా పిండి",
+      "మా పిండి మిల్లుకు స్వాగతం",
+      "ప్రతి కుటుంబానికి తాజా మరియు నాణ్యమైన పిండి.",
+      "మా ఉత్పత్తులు",
+      "గోధుమ పిండి",
+      "బియ్యం పిండి",
+      "చిరుధాన్యాల పిండి",
+      "మమ్మల్ని సంప్రదించండి"
+    ]
+  };
+
+  const ids = [
+    "brand","tagline","welcome","description",
+    "products","wheat","rice","millet","contact"
+  ];
+
+  ids.forEach((id, i) => {
+    document.getElementById(id).textContent = text[lang][i];
+  });
+}
+</script>
+
+</body>
+</html>
