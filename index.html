@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,523 +5,619 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Flour Mill Ganapavaram | Fresh Grinding & Quality</title>
-<meta name="description" content="Flour Mill at Marabavi Center, Ganapavaram. Fresh chilli powder, pickle masala, idly batter, dosa batter and flour grinding. Retail and wholesale services.">
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Flour Mill at Marabavi Center, Ganapavaram. Fresh chilli powder, pickle masala, idly batter, dosa batter and flour grinding.">
 
 <style>
 :root {
- --cream:#fffaf0;
- --gold:#c58b32;
- --dark:#392616;
- --brown:#70451f;
- --text:#493a2a;
- --muted:#81715e;
- --white:#fff;
- --line:#eee2cf;
- --green:#218b52;
+  --cream:#fffaf0;
+  --gold:#c58b32;
+  --dark:#392616;
+  --brown:#70451f;
+  --text:#493a2a;
+  --muted:#81715e;
+  --line:#eee2cf;
+  --green:#218b52;
+  --white:#fff;
 }
 
-*{box-sizing:border-box;margin:0;padding:0}
-
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-
-body{
- background:var(--cream);
- color:var(--text);
- font-family:'DM Sans',sans-serif;
- line-height:1.7;
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
 }
 
-a{text-decoration:none;color:inherit}
-button{font:inherit;cursor:pointer}
-.container{max-width:1150px;margin:auto;padding:0 22px}
-
-.topbar{
- background:var(--dark);
- color:#fff;
- padding:8px 0;
- font-size:13px;
- text-align:center;
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
 }
 
-header{
- position:sticky;
- top:0;
- z-index:100;
- background:rgba(255,250,240,.97);
- border-bottom:1px solid var(--line);
- backdrop-filter:blur(12px);
-}
-
-.nav{
- min-height:75px;
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:15px;
-}
-
-.logo{
- display:flex;
- align-items:center;
- gap:10px;
- font-family:'Playfair Display',serif;
- font-size:21px;
- font-weight:800;
- color:var(--dark);
-}
-
-.logo-icon{
- width:43px;
- height:43px;
- border-radius:50%;
- background:var(--gold);
- color:white;
- display:grid;
- place-items:center;
- font-size:23px;
-}
-
-.nav-links{
- display:flex;
- gap:22px;
- align-items:center;
-}
-
-.nav-links a{
- font-size:14px;
- font-weight:600;
-}
-
-.nav-links a:hover{color:var(--gold)}
-
-.nav-actions{display:flex;align-items:center;gap:8px}
-
-.lang-btn{
- border:1px solid var(--gold);
- background:transparent;
- padding:8px 12px;
- border-radius:6px;
- color:var(--dark);
- font-weight:700;
-}
-
-.menu-btn{
- display:none;
- background:var(--dark);
- color:white;
- border:0;
- border-radius:6px;
- padding:8px 12px;
-}
-
-.hero{
- background:linear-gradient(100deg,#352416ed,#70451fc9),
- url('hero.jpg') center/cover;
- color:white;
- padding:100px 0;
-}
-
-.hero-content{max-width:720px}
-
-.eyebrow{
- color:#f1c878;
- font-weight:800;
- letter-spacing:2px;
- font-size:12px;
- text-transform:uppercase;
-}
-
-.hero h1{
- font-family:'Playfair Display',serif;
- font-size:clamp(40px,7vw,70px);
- line-height:1.13;
- margin:20px 0;
-}
-
-.hero p{
- max-width:620px;
- color:#f5e9d7;
- font-size:17px;
-}
-
-.btns{
- display:flex;
- flex-wrap:wrap;
- gap:12px;
- margin-top:30px;
-}
-
-.btn{
- display:inline-flex;
- align-items:center;
- justify-content:center;
- padding:13px 22px;
- border-radius:6px;
- background:var(--gold);
- color:white;
- font-weight:700;
- border:1px solid var(--gold);
- transition:.2s;
-}
-
-.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-
-.btn.light{
- background:transparent;
- border-color:#fff;
-}
-
-.section{padding:75px 0}
-
-.section-head{
- text-align:center;
- max-width:650px;
- margin:0 auto 38px;
-}
-
-.section-head span{
- color:var(--gold);
- font-size:12px;
- letter-spacing:2px;
- font-weight:800;
-}
-
-.section-head h2{
- font-family:'Playfair Display',serif;
- color:var(--dark);
- font-size:clamp(29px,5vw,42px);
- line-height:1.2;
- margin:10px 0;
-}
-
-.section-head p{color:var(--muted)}
-
-.about-grid{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:45px;
- align-items:center;
-}
-
-.about-image{
- width:100%;
- height:390px;
- object-fit:cover;
- border-radius:12px;
-}
-
-.about-text h2{
- font-family:'Playfair Display',serif;
- font-size:38px;
- line-height:1.2;
- margin:12px 0 18px;
- color:var(--dark);
-}
-
-.about-text p{color:var(--muted);margin-bottom:14px}
-
-.checks{
- list-style:none;
- margin-top:18px;
- display:grid;
- gap:10px;
-}
-
-.checks li:before{
- content:"✓";
- color:var(--green);
- font-weight:900;
- margin-right:10px;
-}
-
-.grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:22px;
-}
-
-.card{
- background:white;
- border:1px solid var(--line);
- border-radius:12px;
- overflow:hidden;
- transition:.25s;
-}
-
-.card:hover{
- transform:translateY(-5px);
- box-shadow:0 12px 30px #54351512;
-}
-
-.card img{
- width:100%;
- height:190px;
- object-fit:cover;
- display:block;
-}
-
-.card-body{padding:20px}
-
-.card h3{
- font-family:'Playfair Display',serif;
- font-size:21px;
- color:var(--dark);
- margin-bottom:7px;
-}
-
-.card p{font-size:14px;color:var(--muted)}
-
-.band{
- background:var(--dark);
- color:white;
-}
-
-.band .section-head h2{color:white}
-.band .section-head p{color:#ddcdb7}
-
-.services{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:15px;
-}
-
-.service{
- padding:25px 15px;
- border:1px solid #ffffff30;
- border-radius:10px;
- text-align:center;
-}
-
-.service .emoji{font-size:35px}
-.service h3{margin:12px 0 6px;font-size:19px}
-.service p{font-size:13px;color:#e4d7c4}
-
-.features{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:22px;
-}
-
-.feature{
- background:white;
- padding:26px;
- border-radius:10px;
- border:1px solid var(--line);
-}
-
-.feature .emoji{font-size:30px}
-.feature h3{margin:10px 0;color:var(--dark)}
-.feature p{font-size:14px;color:var(--muted)}
-
-.process{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:20px;
-}
-
-.step{
- background:white;
- padding:23px;
- border-radius:10px;
- border:1px solid var(--line);
-}
-
-.number{
- width:40px;height:40px;
- border-radius:50%;
- background:#f4e4c6;
- color:var(--brown);
- display:grid;
- place-items:center;
- font-weight:800;
- margin-bottom:15px;
-}
-
-.step h3{font-size:19px;margin-bottom:8px}
-.step p{font-size:14px;color:var(--muted)}
-
-.gallery{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:15px;
-}
-
-.gallery img{
- width:100%;
- height:230px;
- object-fit:cover;
- border-radius:10px;
-}
-
-.faq-list{max-width:800px;margin:auto}
-
-details{
- background:white;
- border:1px solid var(--line);
- padding:18px 20px;
- margin-bottom:12px;
- border-radius:8px;
-}
-
-summary{
- cursor:pointer;
- font-weight:700;
- color:var(--dark);
-}
-
-details p{margin-top:12px;color:var(--muted);font-size:14px}
-
-.contact-area{
- background:#f1e5d1;
-}
-
-.contact-grid{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:35px;
-}
-
-.contact-box{
- background:white;
- border-radius:12px;
- padding:28px;
-}
-
-.contact-box h3{
- font-family:'Playfair Display',serif;
- font-size:25px;
- margin-bottom:18px;
-}
-
-.contact-item{
- padding:13px 0;
- border-bottom:1px solid var(--line);
-}
-
-.contact-item b{display:block;color:var(--dark)}
-.contact-item span{color:var(--muted);font-size:14px}
-
-.map-link{
- display:inline-block;
- margin-top:20px;
- color:var(--brown);
- font-weight:800;
- text-decoration:underline;
-}
-
-footer{
- background:var(--dark);
- color:#fff;
- padding:40px 0 20px;
-}
-
-.footer-grid{
- display:grid;
- grid-template-columns:2fr 1fr 1fr;
- gap:30px;
- padding-bottom:30px;
-}
-
-footer h3{
- font-family:'Playfair Display',serif;
- margin-bottom:12px;
-}
-
-footer p,footer a{
- font-size:14px;
- color:#dfd0bc;
-}
-
-footer .footer-links{
- display:grid;
- gap:8px;
-}
-
-.copyright{
- border-top:1px solid #ffffff30;
- padding-top:18px;
- text-align:center;
- font-size:12px;
- color:#d4c4ad;
-}
-
-.float-whatsapp{
- position:fixed;
- bottom:20px;
- right:20px;
- z-index:99;
- background:#20ae62;
- color:white;
- padding:13px 18px;
- border-radius:50px;
- font-weight:800;
- box-shadow:0 5px 18px #0003;
-}
-
-@media(max-width:850px){
- .nav-links{
-  display:none;
-  position:absolute;
-  top:75px;
-  left:0;
-  right:0;
-  padding:20px;
+body {
   background:var(--cream);
-  flex-direction:column;
-  align-items:flex-start;
-  border-bottom:1px solid var(--line);
- }
- .nav-links.open{display:flex}
- .menu-btn{display:block}
- .grid,.features{grid-template-columns:repeat(2,1fr)}
- .services{grid-template-columns:repeat(2,1fr)}
- .process{grid-template-columns:repeat(2,1fr)}
- .footer-grid{grid-template-columns:1fr 1fr}
+  color:var(--text);
+  font-family:Arial,"Noto Sans Telugu",sans-serif;
+  line-height:1.7;
 }
 
-@media(max-width:600px){
- .container{padding:0 17px}
- .hero{padding:75px 0}
- .section{padding:55px 0}
- .about-grid,.contact-grid{grid-template-columns:1fr}
- .about-image{height:270px}
- .grid,.features,.services,.process,.gallery{grid-template-columns:1fr}
- .card img{height:220px}
- .gallery img{height:220px}
- .footer-grid{grid-template-columns:1fr}
- .logo{font-size:17px}
- .float-whatsapp{padding:11px 14px}
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,select {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+.container {
+  max-width:1150px;
+  margin:auto;
+  padding:0 22px;
+}
+
+.topbar {
+  background:var(--dark);
+  color:white;
+  padding:9px;
+  text-align:center;
+  font-size:13px;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.nav {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:19px;
+  font-weight:bold;
+  color:var(--dark);
+}
+
+.logo-icon {
+  width:43px;
+  height:43px;
+  border-radius:50%;
+  background:var(--gold);
+  color:white;
+  display:grid;
+  place-items:center;
+  font-size:24px;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.nav-links a {
+  font-size:14px;
+  font-weight:bold;
+}
+
+.nav-links a:hover {
+  color:var(--gold);
+}
+
+.nav-actions {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.lang-btn,.menu-btn {
+  padding:9px 13px;
+  border-radius:6px;
+  font-weight:bold;
+}
+
+.lang-btn {
+  background:white;
+  border:1px solid var(--gold);
+  color:var(--dark);
+}
+
+.menu-btn {
+  display:none;
+  background:var(--dark);
+  color:white;
+  border:0;
+}
+
+.hero {
+  background:
+  linear-gradient(100deg,#352416ed,#70451fc9),
+  url("hero.jpg") center/cover;
+  color:white;
+  padding:100px 0;
+}
+
+.hero-content {
+  max-width:720px;
+}
+
+.eyebrow {
+  color:#e8b95f;
+  font-weight:bold;
+  letter-spacing:1px;
+  font-size:13px;
+}
+
+.hero h1 {
+  font-size:clamp(36px,7vw,65px);
+  line-height:1.2;
+  margin:20px 0;
+}
+
+.hero p {
+  color:#f5e9d7;
+  font-size:17px;
+}
+
+.btns {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:28px;
+}
+
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:white;
+  padding:12px 21px;
+  border-radius:6px;
+  font-weight:bold;
+  border:1px solid var(--gold);
+}
+
+.btn.light {
+  background:transparent;
+  border-color:white;
+}
+
+.section {
+  padding:70px 0;
+}
+
+.section-head {
+  text-align:center;
+  max-width:680px;
+  margin:0 auto 38px;
+}
+
+.section-head span {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:bold;
+}
+
+.section-head h2 {
+  color:var(--dark);
+  font-size:clamp(28px,5vw,40px);
+  margin:10px 0;
+}
+
+.section-head p {
+  color:var(--muted);
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.about-image {
+  width:100%;
+  height:380px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.about-text h2 {
+  color:var(--dark);
+  font-size:35px;
+  line-height:1.3;
+  margin:12px 0;
+}
+
+.about-text p {
+  color:var(--muted);
+  margin-bottom:14px;
+}
+
+.checks {
+  list-style:none;
+  margin-top:18px;
+}
+
+.checks li {
+  margin-bottom:9px;
+}
+
+.checks li:before {
+  content:"✓ ";
+  color:var(--green);
+  font-weight:bold;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.card {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:hidden;
+  transition:.2s;
+}
+
+.card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px #54351518;
+}
+
+.card img {
+  width:100%;
+  height:190px;
+  object-fit:cover;
+}
+
+.card-body {
+  padding:20px;
+}
+
+.card h3 {
+  color:var(--dark);
+  font-size:20px;
+  margin-bottom:7px;
+}
+
+.card p {
+  font-size:14px;
+  color:var(--muted);
+}
+
+.band {
+  background:var(--dark);
+  color:white;
+}
+
+.band .section-head h2 {
+  color:white;
+}
+
+.band .section-head p {
+  color:#ddcdb7;
+}
+
+.services {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.service {
+  padding:25px 15px;
+  border:1px solid #ffffff40;
+  border-radius:10px;
+  text-align:center;
+}
+
+.emoji {
+  font-size:32px;
+}
+
+.service h3 {
+  margin:10px 0;
+}
+
+.service p {
+  font-size:13px;
+  color:#e4d7c4;
+}
+
+.features {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.feature,.step {
+  background:white;
+  padding:24px;
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+
+.feature h3,.step h3 {
+  color:var(--dark);
+  margin:10px 0;
+}
+
+.feature p,.step p {
+  font-size:14px;
+  color:var(--muted);
+}
+
+.process {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.number {
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:#f4e4c6;
+  color:var(--brown);
+  display:grid;
+  place-items:center;
+  font-weight:bold;
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.gallery img {
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.faq-list {
+  max-width:800px;
+  margin:auto;
+}
+
+details {
+  background:white;
+  border:1px solid var(--line);
+  padding:17px;
+  margin-bottom:12px;
+  border-radius:8px;
+}
+
+summary {
+  cursor:pointer;
+  font-weight:bold;
+  color:var(--dark);
+}
+
+details p {
+  margin-top:10px;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.contact-area {
+  background:#f1e5d1;
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+.contact-box {
+  background:white;
+  border-radius:12px;
+  padding:26px;
+}
+
+.contact-box h3 {
+  color:var(--dark);
+  font-size:24px;
+  margin-bottom:18px;
+}
+
+.contact-item {
+  padding:12px 0;
+  border-bottom:1px solid var(--line);
+}
+
+.contact-item b {
+  display:block;
+  color:var(--dark);
+}
+
+.contact-item span {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.map-link {
+  display:inline-block;
+  margin-top:20px;
+  color:var(--brown);
+  font-weight:bold;
+  text-decoration:underline;
+}
+
+form label {
+  display:block;
+  margin:12px 0 5px;
+  font-weight:bold;
+  color:var(--dark);
+}
+
+form input,form select {
+  width:100%;
+  padding:12px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:white;
+}
+
+form input:focus,form select:focus {
+  outline:2px solid var(--gold);
+  border-color:var(--gold);
+}
+
+.submit-btn {
+  margin-top:18px;
+  width:100%;
+  background:var(--green);
+  color:white;
+  border:0;
+  padding:13px;
+  border-radius:6px;
+  font-weight:bold;
+}
+
+footer {
+  background:var(--dark);
+  color:white;
+  padding:40px 0 20px;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:25px;
+  padding-bottom:25px;
+}
+
+footer h3 {
+  margin-bottom:12px;
+}
+
+footer p,footer a {
+  color:#dfd0bc;
+  font-size:14px;
+}
+
+.footer-links {
+  display:grid;
+  gap:8px;
+}
+
+.copyright {
+  border-top:1px solid #ffffff30;
+  padding-top:18px;
+  text-align:center;
+  color:#d4c4ad;
+  font-size:12px;
+}
+
+.float-whatsapp {
+  position:fixed;
+  bottom:18px;
+  right:18px;
+  z-index:99;
+  background:#20ae62;
+  color:white;
+  padding:12px 17px;
+  border-radius:50px;
+  font-weight:bold;
+  box-shadow:0 5px 18px #0003;
+}
+
+@media(max-width:850px) {
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:75px;
+    left:0;
+    right:0;
+    padding:20px;
+    background:var(--cream);
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid var(--line);
+  }
+
+  .nav-links.open {
+    display:flex;
+  }
+
+  .menu-btn {
+    display:block;
+  }
+
+  .grid,.features {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .services,.process {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px) {
+  .container {
+    padding:0 16px;
+  }
+
+  .hero {
+    padding:70px 0;
+  }
+
+  .section {
+    padding:50px 0;
+  }
+
+  .about-grid,.contact-grid {
+    grid-template-columns:1fr;
+  }
+
+  .about-image {
+    height:260px;
+  }
+
+  .grid,.features,.services,.process,.gallery {
+    grid-template-columns:1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns:1fr;
+  }
+
+  .logo {
+    font-size:15px;
+  }
+
+  .float-whatsapp {
+    padding:10px 13px;
+  }
 }
 </style>
 </head>
- 
-<script>
-let currentLanguage = "en";
-
-function changeLanguage() {
-  currentLanguage = currentLanguage === "en" ? "te" : "en";
-
-  document.documentElement.lang =
-    currentLanguage === "te" ? "te" : "en";
-
-  document.querySelectorAll("[data-en][data-te]").forEach(element => {
-    element.textContent = element.getAttribute(
-      currentLanguage === "en" ? "data-en" : "data-te"
-    );
-  });
-
-  document.querySelector(".lang-btn").textContent =
-    currentLanguage === "en" ? "తెలుగు" : "English";
-}
-</script>
-
 
 <body>
 
 <div class="topbar">
-📍 Marabavi Center, Ganapavaram &nbsp; | &nbsp; 🕒 Open Daily: 6 AM – 9 PM
+📍 <span data-en="Marabavi Center, Ganapavaram" data-te="మారబావి సెంటర్, గణపవరం">Marabavi Center, Ganapavaram</span>
+&nbsp; | &nbsp;
+🕒 <span data-en="Open Daily: 6 AM – 9 PM" data-te="ప్రతిరోజూ: ఉదయం 6 – రాత్రి 9">Open Daily: 6 AM – 9 PM</span>
 </div>
 
 <header>
@@ -530,7 +625,7 @@ function changeLanguage() {
 
 <a href="#home" class="logo">
 <span class="logo-icon">🌾</span>
-<span>FLOUR MILL<br><small style="font-size:11px;font-family:DM Sans">GANAPAVARAM</small></span>
+<span>FLOUR MILL<br><small style="font-size:11px">GANAPAVARAM</small></span>
 </a>
 
 <nav class="nav-links" id="navLinks">
@@ -543,14 +638,14 @@ function changeLanguage() {
 </nav>
 
 <div class="nav-actions">
-<button class="lang-btn" onclick="changeLanguage()">తెలుగు</button>
-<button class="menu-btn" onclick="toggleMenu()">☰</button>
+<button class="lang-btn" id="langBtn" type="button">తెలుగు</button>
+<button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
 </div>
 
 </div>
 </header>
 
-<!-- HERO -->
+<main>
 
 <section class="hero" id="home">
 <div class="container hero-content">
@@ -562,20 +657,18 @@ data-te="తాజా గ్రైండింగ్. నాణ్యమైన �
 Fresh Grinding. Honest Quality. Fair Prices.
 </h1>
 
-<p data-en="Your trusted local flour mill at Marabavi Center, Ganapavaram. We provide chilli powder, pickle masala, idly batter, dosa batter and other grinding services for retail and wholesale customers."
-data-te="మారబావి సెంటర్, గణపవరం లో మీ నమ్మకమైన పిండి మిల్లు. కారం పొడి, పచ్చడి మసాలా, ఇడ్లీ పిండి, దోస పిండి మరియు ఇతర గ్రైండింగ్ సేవలు రిటైల్ మరియు హోల్‌సేల్ వినియోగదారులకు అందుబాటులో ఉన్నాయి.">
-Your trusted local flour mill at Marabavi Center, Ganapavaram. We provide chilli powder, pickle masala, idly batter, dosa batter and other grinding services for retail and wholesale customers.
+<p data-en="Your trusted local flour mill at Marabavi Center, Ganapavaram. We provide chilli powder, pickle masala, idly batter, dosa batter and other grinding services."
+data-te="మారబావి సెంటర్, గణపవరం లో మీ నమ్మకమైన పిండి మిల్లు. కారం పొడి, పచ్చడి మసాలా, ఇడ్లీ పిండి, దోస పిండి మరియు ఇతర గ్రైండింగ్ సేవలు అందుబాటులో ఉన్నాయి.">
+Your trusted local flour mill at Marabavi Center, Ganapavaram. We provide chilli powder, pickle masala, idly batter, dosa batter and other grinding services.
 </p>
 
 <div class="btns">
-<a class="btn" href="tel:+916305335611">📞 Call Now</a>
-<a class="btn light" href="https://wa.me/916305335611" target="_blank">WhatsApp Enquiry</a>
+<a class="btn" href="tel:+916305335611" data-en="📞 Call Now" data-te="📞 ఇప్పుడే కాల్ చేయండి">📞 Call Now</a>
+<a class="btn light" href="https://wa.me/916305335611" target="_blank" rel="noopener" data-en="WhatsApp Enquiry" data-te="వాట్సాప్ ద్వారా సంప్రదించండి">WhatsApp Enquiry</a>
 </div>
 
 </div>
 </section>
-
-<!-- ABOUT -->
 
 <section class="section" id="about">
 <div class="container about-grid">
@@ -583,10 +676,9 @@ Your trusted local flour mill at Marabavi Center, Ganapavaram. We provide chilli
 <img class="about-image" src="mill.jpg" alt="Our flour mill">
 
 <div class="about-text">
-<span class="eyebrow">WELCOME TO OUR MILL</span>
+<span class="eyebrow" data-en="WELCOME TO OUR MILL" data-te="మా మిల్లుకు స్వాగతం">WELCOME TO OUR MILL</span>
 
-<h2 data-en="Quality Grinding for Every Home"
-data-te="ప్రతి ఇంటికి నాణ్యమైన గ్రైండింగ్">
+<h2 data-en="Quality Grinding for Every Home" data-te="ప్రతి ఇంటికి నాణ్యమైన గ్రైండింగ్">
 Quality Grinding for Every Home
 </h2>
 
@@ -595,9 +687,9 @@ data-te="మేము మారబావి సెంటర్, గణపవర�
 We are a local flour mill serving customers at Marabavi Center, Ganapavaram. Our goal is to provide fresh grinding services at reasonable prices.
 </p>
 
-<p data-en="Whether you need a small quantity for your home or a larger quantity for business, contact us for your requirements."
-data-te="మీ ఇంటి అవసరాలకు కొద్దిగా కావాలన్నా, వ్యాపారానికి ఎక్కువ పరిమాణంలో కావాలన్నా, మీ అవసరాల కోసం మమ్మల్ని సంప్రదించండి.">
-Whether you need a small quantity for your home or a larger quantity for business, contact us for your requirements.
+<p data-en="Whether you need a small quantity for your home or a larger quantity for business, contact us."
+data-te="మీ ఇంటి అవసరాలకు కొద్దిగా కావాలన్నా, వ్యాపారానికి ఎక్కువ పరిమాణంలో కావాలన్నా, మమ్మల్ని సంప్రదించండి.">
+Whether you need a small quantity for your home or a larger quantity for business, contact us.
 </p>
 
 <ul class="checks">
@@ -610,18 +702,14 @@ Whether you need a small quantity for your home or a larger quantity for busines
 </div>
 </section>
 
-<!-- PRODUCTS -->
-
 <section class="section" id="products" style="background:#f5eddf">
 <div class="container">
 
 <div class="section-head">
-<span>OUR PRODUCTS</span>
-<h2 data-en="What We Offer" data-te="మా ఉత్పత్తులు">What We Offer</h2>
-<p data-en="A range of fresh grinding options for everyday cooking and household needs."
-data-te="రోజువారీ వంటలు మరియు ఇంటి అవసరాల కోసం వివిధ రకాల తాజా గ్రైండింగ్ సేవలు.">
-A range of fresh grinding options for everyday cooking and household needs.
-</p>
+<span data-en="OUR PRODUCTS" data-te="మా ఉత్పత్తులు">OUR PRODUCTS</span>
+<h2 data-en="What We Offer" data-te="మేము అందించేవి">What We Offer</h2>
+<p data-en="Fresh grinding options for everyday cooking and household needs."
+data-te="రోజువారీ వంటలు మరియు ఇంటి అవసరాల కోసం తాజా గ్రైండింగ్ సేవలు.">Fresh grinding options for everyday cooking and household needs.</p>
 </div>
 
 <div class="grid">
@@ -629,204 +717,191 @@ A range of fresh grinding options for everyday cooking and household needs.
 <div class="card">
 <img src="chilli.jpg" alt="Fresh chilli powder">
 <div class="card-body">
-<h3>🌶️ Chilli Powder</h3>
-<p>Fresh chilli grinding according to your preferred fineness.</p>
+<h3 data-en="🌶️ Chilli Powder" data-te="🌶️ కారం పొడి">🌶️ Chilli Powder</h3>
+<p data-en="Fresh chilli grinding according to your preferred fineness." data-te="మీకు కావలసిన విధంగా కారం పొడి గ్రైండింగ్.">Fresh chilli grinding according to your preferred fineness.</p>
 </div>
 </div>
 
 <div class="card">
 <img src="spices.jpg" alt="Spice powder">
 <div class="card-body">
-<h3>🥘 Pickle Masala</h3>
-<p>Grinding spices and masala for homemade pickles.</p>
+<h3 data-en="🥘 Pickle Masala" data-te="🥘 పచ్చడి మసాలా">🥘 Pickle Masala</h3>
+<p data-en="Grinding spices and masala for homemade pickles." data-te="ఇంట్లో తయారు చేసే పచ్చళ్ల కోసం మసాలా గ్రైండింగ్.">Grinding spices and masala for homemade pickles.</p>
 </div>
 </div>
 
 <div class="card">
 <img src="wheat.jpg" alt="Wheat flour">
 <div class="card-body">
-<h3>🌾 Wheat Flour</h3>
-<p>Wheat flour grinding for everyday household use.</p>
+<h3 data-en="🌾 Wheat Flour" data-te="🌾 గోధుమ పిండి">🌾 Wheat Flour</h3>
+<p data-en="Wheat flour grinding for everyday household use." data-te="రోజువారీ ఇంటి అవసరాలకు గోధుమ పిండి గ్రైండింగ్.">Wheat flour grinding for everyday household use.</p>
 </div>
 </div>
 
 <div class="card">
 <img src="rice.jpg" alt="Rice flour">
 <div class="card-body">
-<h3>🍚 Rice Flour</h3>
-<p>Fresh rice flour grinding for different food preparations.</p>
+<h3 data-en="🍚 Rice Flour" data-te="🍚 బియ్యం పిండి">🍚 Rice Flour</h3>
+<p data-en="Fresh rice flour grinding for different food preparations." data-te="వివిధ వంటకాల కోసం తాజా బియ్యం పిండి గ్రైండింగ్.">Fresh rice flour grinding for different food preparations.</p>
 </div>
 </div>
 
 <div class="card">
 <img src="batter.jpg" alt="Idly batter">
 <div class="card-body">
-<h3>🥣 Idly Batter</h3>
-<p>Freshly ground batter for soft and delicious idlis.</p>
+<h3 data-en="🥣 Idly Batter" data-te="🥣 ఇడ్లీ పిండి">🥣 Idly Batter</h3>
+<p data-en="Freshly ground batter for soft and delicious idlis." data-te="మెత్తని ఇడ్లీల కోసం తాజా ఇడ్లీ పిండి.">Freshly ground batter for soft and delicious idlis.</p>
 </div>
 </div>
 
 <div class="card">
 <img src="dosa.jpg" alt="Dosa batter">
 <div class="card-body">
-<h3>🥞 Dosa Batter</h3>
-<p>Smooth and fresh batter for homemade dosas.</p>
+<h3 data-en="🥞 Dosa Batter" data-te="🥞 దోస పిండి">🥞 Dosa Batter</h3>
+<p data-en="Smooth and fresh batter for homemade dosas." data-te="ఇంట్లో దోసెల కోసం తాజా దోస పిండి.">Smooth and fresh batter for homemade dosas.</p>
 </div>
 </div>
 
 </div>
 </div>
 </section>
-
-<!-- SERVICES -->
 
 <section class="section band" id="services">
 <div class="container">
 
 <div class="section-head">
-<span>OUR SERVICES</span>
+<span data-en="OUR SERVICES" data-te="మా సేవలు">OUR SERVICES</span>
 <h2 data-en="Grinding Services" data-te="మా గ్రైండింగ్ సేవలు">Grinding Services</h2>
-<p data-en="Your requirements matter. Tell us what you need."
-data-te="మీ అవసరాలే ముఖ్యం. మీకు ఏమి కావాలో మాకు చెప్పండి.">
-Your requirements matter. Tell us what you need.
-</p>
+<p data-en="Tell us what you need." data-te="మీకు ఏ సేవ కావాలో మాకు తెలియజేయండి.">Tell us what you need.</p>
 </div>
 
 <div class="services">
+
 <div class="service">
 <div class="emoji">🌶️</div>
-<h3>Chilli Grinding</h3>
-<p>Fine and coarse grinding as requested.</p>
+<h3 data-en="Chilli Grinding" data-te="కారం గ్రైండింగ్">Chilli Grinding</h3>
+<p data-en="Fine and coarse grinding as requested." data-te="మీ అవసరానికి అనుగుణంగా మెత్తగా లేదా కొంచెం ముతకగా గ్రైండింగ్.">Fine and coarse grinding as requested.</p>
 </div>
 
 <div class="service">
 <div class="emoji">🥘</div>
-<h3>Masala Grinding</h3>
-<p>Spices and pickle masala grinding.</p>
+<h3 data-en="Masala Grinding" data-te="మసాలా గ్రైండింగ్">Masala Grinding</h3>
+<p data-en="Spices and pickle masala grinding." data-te="సుగంధ ద్రవ్యాలు మరియు పచ్చడి మసాలా గ్రైండింగ్.">Spices and pickle masala grinding.</p>
 </div>
 
 <div class="service">
 <div class="emoji">🥣</div>
-<h3>Idly Grinding</h3>
-<p>Fresh idly batter preparation.</p>
+<h3 data-en="Idly Grinding" data-te="ఇడ్లీ గ్రైండింగ్">Idly Grinding</h3>
+<p data-en="Fresh idly batter preparation." data-te="తాజా ఇడ్లీ పిండి తయారీ.">Fresh idly batter preparation.</p>
 </div>
 
 <div class="service">
 <div class="emoji">🥞</div>
-<h3>Dosa Grinding</h3>
-<p>Fresh dosa batter preparation.</p>
-</div>
+<h3 data-en="Dosa Grinding" data-te="దోస గ్రైండింగ్">Dosa Grinding</h3>
+<p data-en="Fresh dosa batter preparation." data-te="తాజా దోస పిండి తయారీ.">Fresh dosa batter preparation.</p>
 </div>
 
+</div>
 </div>
 </section>
-
-<!-- WHY CHOOSE US -->
 
 <section class="section">
 <div class="container">
 
 <div class="section-head">
-<span>WHY CHOOSE US</span>
-<h2 data-en="A Better Grinding Experience"
-data-te="మెరుగైన గ్రైండింగ్ సేవలు">
-A Better Grinding Experience
-</h2>
-<p>We focus on your needs and provide service with care.</p>
+<span data-en="WHY CHOOSE US" data-te="మమ్మల్ని ఎందుకు ఎంచుకోవాలి">WHY CHOOSE US</span>
+<h2 data-en="A Better Grinding Experience" data-te="మెరుగైన గ్రైండింగ్ సేవలు">A Better Grinding Experience</h2>
+<p data-en="We focus on your needs and provide service with care." data-te="మీ అవసరాలకు ప్రాధాన్యతనిస్తూ శ్రద్ధతో సేవలందిస్తాము.">We focus on your needs and provide service with care.</p>
 </div>
 
 <div class="features">
 
 <div class="feature">
 <div class="emoji">⭐</div>
-<h3>Quality Focus</h3>
-<p>We aim to provide quality grinding according to customer requirements.</p>
+<h3 data-en="Quality Focus" data-te="నాణ్యతకు ప్రాధాన్యత">Quality Focus</h3>
+<p data-en="Quality grinding according to customer requirements." data-te="కస్టమర్ల అవసరాలకు అనుగుణంగా నాణ్యమైన గ్రైండింగ్.">Quality grinding according to customer requirements.</p>
 </div>
 
 <div class="feature">
 <div class="emoji">💰</div>
-<h3>Fair Prices</h3>
-<p>Reasonable prices for your everyday grinding needs.</p>
+<h3 data-en="Fair Prices" data-te="సరసమైన ధరలు">Fair Prices</h3>
+<p data-en="Reasonable prices for your everyday grinding needs." data-te="మీ రోజువారీ గ్రైండింగ్ అవసరాలకు సరసమైన ధరలు.">Reasonable prices for your everyday grinding needs.</p>
 </div>
 
 <div class="feature">
 <div class="emoji">🏪</div>
-<h3>Retail & Wholesale</h3>
-<p>Contact us for small and large quantity requirements.</p>
+<h3 data-en="Retail & Wholesale" data-te="రిటైల్ మరియు హోల్‌సేల్">Retail & Wholesale</h3>
+<p data-en="Contact us for small and large quantity requirements." data-te="తక్కువ లేదా ఎక్కువ పరిమాణాల కోసం మమ్మల్ని సంప్రదించండి.">Contact us for small and large quantity requirements.</p>
 </div>
 
 <div class="feature">
 <div class="emoji">⚡</div>
-<h3>Urgent Orders</h3>
-<p>Let us know if you need your grinding work urgently.</p>
+<h3 data-en="Urgent Orders" data-te="అత్యవసర ఆర్డర్లు">Urgent Orders</h3>
+<p data-en="Let us know if you need your grinding work urgently." data-te="అత్యవసరంగా గ్రైండింగ్ కావాలంటే ముందుగా తెలియజేయండి.">Let us know if you need your grinding work urgently.</p>
 </div>
 
 <div class="feature">
 <div class="emoji">🤝</div>
-<h3>Customer Care</h3>
-<p>We value every customer and their requirements.</p>
+<h3 data-en="Customer Care" data-te="కస్టమర్ సేవలు">Customer Care</h3>
+<p data-en="We value every customer and their requirements." data-te="ప్రతి కస్టమర్ మరియు వారి అవసరాలకు మేము విలువ ఇస్తాము.">We value every customer and their requirements.</p>
 </div>
 
 <div class="feature">
 <div class="emoji">📍</div>
-<h3>Local Service</h3>
-<p>Conveniently located at Marabavi Center, Ganapavaram.</p>
+<h3 data-en="Local Service" data-te="స్థానిక సేవలు">Local Service</h3>
+<p data-en="Located at Marabavi Center, Ganapavaram." data-te="మారబావి సెంటర్, గణపవరం వద్ద మా మిల్లు ఉంది.">Located at Marabavi Center, Ganapavaram.</p>
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- HOW IT WORKS -->
-
 <section class="section" style="background:#f5eddf">
 <div class="container">
 
 <div class="section-head">
-<span>SIMPLE PROCESS</span>
+<span data-en="SIMPLE PROCESS" data-te="సులభమైన విధానం">SIMPLE PROCESS</span>
 <h2 data-en="How It Works" data-te="మా పని విధానం">How It Works</h2>
-<p>Four simple steps to get your grinding done.</p>
+<p data-en="Four simple steps to get your grinding done." data-te="మీ గ్రైండింగ్ పని పూర్తి చేయడానికి నాలుగు సులభమైన దశలు.">Four simple steps to get your grinding done.</p>
 </div>
 
 <div class="process">
 
 <div class="step">
 <div class="number">01</div>
-<h3>Bring Your Items</h3>
-<p>Bring your chillies, spices, grains or other items.</p>
+<h3 data-en="Bring Your Items" data-te="మీ సరుకులు తీసుకురండి">Bring Your Items</h3>
+<p data-en="Bring your chillies, spices, grains or other items." data-te="కారం, మసాలాలు, ధాన్యాలు లేదా ఇతర సరుకులు తీసుకురండి.">Bring your chillies, spices, grains or other items.</p>
 </div>
 
 <div class="step">
 <div class="number">02</div>
-<h3>Tell Your Needs</h3>
-<p>Explain your preferred grinding style and quantity.</p>
+<h3 data-en="Tell Your Needs" data-te="మీ అవసరాలు చెప్పండి">Tell Your Needs</h3>
+<p data-en="Explain your preferred grinding style and quantity." data-te="మీకు కావలసిన గ్రైండింగ్ విధానం మరియు పరిమాణం చెప్పండి.">Explain your preferred grinding style and quantity.</p>
 </div>
 
 <div class="step">
 <div class="number">03</div>
-<h3>Fresh Grinding</h3>
-<p>We prepare your items according to your request.</p>
+<h3 data-en="Fresh Grinding" data-te="తాజా గ్రైండింగ్">Fresh Grinding</h3>
+<p data-en="We prepare your items according to your request." data-te="మీ అభ్యర్థన ప్రకారం మీ సరుకులను గ్రైండింగ్ చేస్తాము.">We prepare your items according to your request.</p>
 </div>
 
 <div class="step">
 <div class="number">04</div>
-<h3>Collect Your Order</h3>
-<p>Collect your finished grinding order from our mill.</p>
+<h3 data-en="Collect Your Order" data-te="మీ సరుకులు తీసుకెళ్లండి">Collect Your Order</h3>
+<p data-en="Collect your finished grinding order from our mill." data-te="గ్రైండింగ్ పూర్తయిన తర్వాత మీ సరుకులను తీసుకెళ్లండి.">Collect your finished grinding order from our mill.</p>
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- GALLERY -->
-
 <section class="section" id="gallery">
 <div class="container">
 
 <div class="section-head">
-<span>PHOTO GALLERY</span>
-<h2>Our Mill Gallery</h2>
-<p>Take a look at our products and grinding work.</p>
+<span data-en="PHOTO GALLERY" data-te="ఫోటో గ్యాలరీ">PHOTO GALLERY</span>
+<h2 data-en="Our Mill Gallery" data-te="మా మిల్లు చిత్రాలు">Our Mill Gallery</h2>
+<p data-en="Take a look at our products and grinding work." data-te="మా ఉత్పత్తులు మరియు గ్రైండింగ్ పనులను చూడండి.">Take a look at our products and grinding work.</p>
 </div>
 
 <div class="gallery">
@@ -841,112 +916,321 @@ A Better Grinding Experience
 </div>
 </section>
 
-<!-- FAQ -->
-
 <section class="section" style="background:#f5eddf">
 <div class="container">
 
 <div class="section-head">
-<span>FAQ</span>
-<h2>Frequently Asked Questions</h2>
-<p>Some useful information for our customers.</p>
+<span data-en="FAQ" data-te="తరచుగా అడిగే ప్రశ్నలు">FAQ</span>
+<h2 data-en="Frequently Asked Questions" data-te="తరచుగా అడిగే ప్రశ్నలు">Frequently Asked Questions</h2>
+<p data-en="Useful information for our customers." data-te="మా కస్టమర్ల కోసం ఉపయోగకరమైన సమాచారం.">Useful information for our customers.</p>
 </div>
 
 <div class="faq-list">
 
 <details>
-<summary>Where is your flour mill located?</summary>
-<p>We are located at Marabavi Center, Ganapavaram.</p>
+<summary data-en="Where is your flour mill located?" data-te="మీ పిండి మిల్లు ఎక్కడ ఉంది?">Where is your flour mill located?</summary>
+<p data-en="We are located at Marabavi Center, Ganapavaram." data-te="మా మిల్లు మారబావి సెంటర్, గణపవరం వద్ద ఉంది.">We are located at Marabavi Center, Ganapavaram.</p>
 </details>
 
 <details>
-<summary>What are your working hours?</summary>
-<p>Our stated working hours are 6 AM to 9 PM daily.</p>
+<summary data-en="What are your working hours?" data-te="మీ పని వేళలు ఏమిటి?">What are your working hours?</summary>
+<p data-en="Our stated working hours are 6 AM to 9 PM daily." data-te="మా పని వేళలు ప్రతిరోజూ ఉదయం 6 గంటల నుండి రాత్రి 9 గంటల వరకు.">Our stated working hours are 6 AM to 9 PM daily.</p>
 </details>
 
 <details>
-<summary>Do you provide wholesale services?</summary>
-<p>Yes. Contact us to discuss your quantity requirements.</p>
+<summary data-en="Do you provide wholesale services?" data-te="హోల్‌సేల్ సేవలు అందిస్తారా?">Do you provide wholesale services?</summary>
+<p data-en="Yes. Contact us to discuss your quantity requirements." data-te="అవును. మీ పరిమాణ అవసరాల గురించి మాట్లాడటానికి మమ్మల్ని సంప్రదించండి.">Yes. Contact us to discuss your quantity requirements.</p>
 </details>
 
 <details>
-<summary>Can I ask for urgent grinding?</summary>
-<p>Yes. Please contact us in advance and tell us your requirement.</p>
+<summary data-en="Can I ask for urgent grinding?" data-te="అత్యవసర గ్రైండింగ్ చేయించుకోవచ్చా?">Can I ask for urgent grinding?</summary>
+<p data-en="Please contact us in advance and tell us your requirement." data-te="దయచేసి ముందుగా మమ్మల్ని సంప్రదించి మీ అవసరాన్ని తెలియజేయండి.">Please contact us in advance and tell us your requirement.</p>
 </details>
 
 <details>
-<summary>How can I know the grinding prices?</summary>
-<p>Call us to confirm the current rates before visiting.</p>
+<summary data-en="How can I know the grinding prices?" data-te="గ్రైండింగ్ ధరలు ఎలా తెలుసుకోవాలి?">How can I know the grinding prices?</summary>
+<p data-en="Call us to confirm the current rates before visiting." data-te="మిల్లుకు వచ్చే ముందు ప్రస్తుత ధరలను తెలుసుకోవడానికి మాకు కాల్ చేయండి.">Call us to confirm the current rates before visiting.</p>
 </details>
 
 </div>
 </div>
 </section>
 
-<!-- CONTACT -->
-
 <section class="section contact-area" id="contact">
 <div class="container">
 
 <div class="section-head">
-<span>GET IN TOUCH</span>
-<h2>Visit Us or Contact Us</h2>
-<p>We are happy to help with your grinding requirements.</p>
+<span data-en="GET IN TOUCH" data-te="మమ్మల్ని సంప్రదించండి">GET IN TOUCH</span>
+<h2 data-en="Visit Us or Contact Us" data-te="మమ్మల్ని సందర్శించండి లేదా సంప్రదించండి">Visit Us or Contact Us</h2>
+<p data-en="We are happy to help with your grinding requirements." data-te="మీ గ్రైండింగ్ అవసరాలకు సహాయం చేయడానికి మేము సిద్ధంగా ఉన్నాము.">We are happy to help with your grinding requirements.</p>
 </div>
 
 <div class="contact-grid">
 
 <div class="contact-box">
-<h3>Contact Information</h3>
+<h3 data-en="Contact Information" data-te="సంప్రదింపు వివరాలు">Contact Information</h3>
 
 <div class="contact-item">
-<b>📍 Address</b>
+<b data-en="📍 Address" data-te="📍 చిరునామా">📍 Address</b>
 <span>Marabavi Center, Ganapavaram</span>
 </div>
 
 <div class="contact-item">
-<b>📞 Phone Number</b>
+<b data-en="📞 Phone Number" data-te="📞 ఫోన్ నంబర్">📞 Phone Number</b>
 <span><a href="tel:+916305335611">6305335611</a></span>
 </div>
 
 <div class="contact-item">
-<b>👤 Contact Person</b>
+<b data-en="👤 Contact Person" data-te="👤 సంప్రదించవలసిన వ్యక్తి">👤 Contact Person</b>
 <span>Laxmi</span>
 </div>
 
 <div class="contact-item">
-<b>🕒 Working Hours</b>
+<b data-en="🕒 Working Hours" data-te="🕒 పని వేళలు">🕒 Working Hours</b>
 <span>6:00 AM – 9:00 PM</span>
 </div>
 
 <div class="contact-item">
-<b>🏪 Business Type</b>
-<span>Retail and Wholesale</span>
+<b data-en="🏪 Business Type" data-te="🏪 వ్యాపార రకం">🏪 Business Type</b>
+<span data-en="Retail and Wholesale" data-te="రిటైల్ మరియు హోల్‌సేల్">Retail and Wholesale</span>
 </div>
 
-<a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Marabavi+Center+Ganapavaram" target="_blank">
+<a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Marabavi+Center+Ganapavaram" target="_blank" rel="noopener" data-en="📍 Find Our Location on Google Maps →" data-te="📍 గూగుల్ మ్యాప్స్‌లో మా చిరునామా చూడండి →">
 📍 Find Our Location on Google Maps →
 </a>
 </div>
 
 <div class="contact-box">
-<h3>Send an Enquiry</h3>
-<p style="color:#81715e;font-size:14px;margin-bottom:20px">
-Have a question about grinding, quantity or pricing? Send us a WhatsApp message.
+<h3 data-en="Send an Enquiry" data-te="విచారణ పంపండి">Send an Enquiry</h3>
+
+<p style="color:#81715e;font-size:14px" data-en="Enter your details to send a WhatsApp message." data-te="వాట్సాప్ సందేశం పంపడానికి మీ వివరాలు నమోదు చేయండి.">
+Enter your details to send a WhatsApp message.
 </p>
 
 <form id="enquiryForm">
-<label for="customerName">Your Name</label>
-<input id="customerName" required placeholder="Enter your name">
 
-<label for="customerPhone">Your Phone Number</label>
-<input id="customerPhone" type="tel" required placeholder="Enter phone number">
+<label for="customerName" data-en="Your Name" data-te="మీ పేరు">Your Name</label>
+<input id="customerName" required maxlength="80" autocomplete="name"
+data-placeholder-en="Enter your name"
+data-placeholder-te="మీ పేరు నమోదు చేయండి"
+placeholder="Enter your name">
 
-<label for="customerService">Select Service</label>
+<label for="customerPhone" data-en="Your Phone Number" data-te="మీ ఫోన్ నంబర్">Your Phone Number</label>
+<input id="customerPhone" type="tel" required maxlength="15" autocomplete="tel"
+data-placeholder-en="Enter phone number"
+data-placeholder-te="ఫోన్ నంబర్ నమోదు చేయండి"
+placeholder="Enter phone number">
+
+<label for="customerService" data-en="Select Service" data-te="సేవను ఎంచుకోండి">Select Service</label>
 <select id="customerService" required>
-<option value="">Choose a service</option>
-<option>Chilli Powder</option>
-<option>Pickle Masala</option>
-<option>Wheat Flour</option>
-<option>Rice Flour</option>
-<
+<option value="" data-en="Choose a service" data-te="సేవను ఎంచుకోండి">Choose a service</option>
+<option value="Chilli Powder" data-en="Chilli Powder" data-te="కారం పొడి">Chilli Powder</option>
+<option value="Pickle Masala" data-en="Pickle Masala" data-te="పచ్చడి మసాలా">Pickle Masala</option>
+<option value="Wheat Flour" data-en="Wheat Flour" data-te="గోధుమ పిండి">Wheat Flour</option>
+<option value="Rice Flour" data-en="Rice Flour" data-te="బియ్యం పిండి">Rice Flour</option>
+<option value="Idly Batter" data-en="Idly Batter" data-te="ఇడ్లీ పిండి">Idly Batter</option>
+<option value="Dosa Batter" data-en="Dosa Batter" data-te="దోస పిండి">Dosa Batter</option>
+<option value="Other" data-en="Other" data-te="ఇతర సేవ">Other</option>
+</select>
+
+<label for="customerMessage" data-en="Additional Details" data-te="అదనపు వివరాలు">Additional Details</label>
+<input id="customerMessage" maxlength="300"
+data-placeholder-en="Enter quantity or other details"
+data-placeholder-te="పరిమాణం లేదా ఇతర వివరాలు నమోదు చేయండి"
+placeholder="Enter quantity or other details">
+
+<button class="submit-btn" type="submit"
+data-en="Send WhatsApp Enquiry" data-te="వాట్సాప్ ద్వారా పంపండి">
+Send WhatsApp Enquiry
+</button>
+
+</form>
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+<h3>🌾 FLOUR MILL GANAPAVARAM</h3>
+<p data-en="Fresh grinding and quality service at Marabavi Center, Ganapavaram."
+data-te="మారబావి సెంటర్, గణపవరం వద్ద తాజా గ్రైండింగ్ మరియు నాణ్యమైన సేవలు.">
+Fresh grinding and quality service at Marabavi Center, Ganapavaram.
+</p>
+</div>
+
+<div>
+<h3 data-en="Quick Links" data-te="ముఖ్యమైన లింకులు">Quick Links</h3>
+<div class="footer-links">
+<a href="#home" data-en="Home" data-te="హోమ్">Home</a>
+<a href="#about" data-en="About Us" data-te="మా గురించి">About Us</a>
+<a href="#products" data-en="Products" data-te="ఉత్పత్తులు">Products</a>
+<a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a>
+</div>
+</div>
+
+<div>
+<h3 data-en="Contact" data-te="సంప్రదించండి">Contact</h3>
+<p>6305335611</p>
+<p>Marabavi Center, Ganapavaram</p>
+</div>
+
+</div>
+
+<div class="copyright">
+© <span id="year"></span> Flour Mill Ganapavaram.
+<span data-en="All Rights Reserved." data-te="అన్ని హక్కులు ప్రత్యేకించబడ్డాయి.">All Rights Reserved.</span>
+</div>
+
+</div>
+</footer>
+
+<a class="float-whatsapp" href="https://wa.me/916305335611" target="_blank" rel="noopener">
+💬 WhatsApp
+</a>
+
+<script>
+(function () {
+  "use strict";
+
+  const languageButton = document.getElementById("langBtn");
+  const menuButton = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+  const enquiryForm = document.getElementById("enquiryForm");
+
+  let currentLanguage = "en";
+
+  // Read saved language safely
+  try {
+    const savedLanguage = localStorage.getItem("flourMillLanguage");
+    if (savedLanguage === "en" || savedLanguage === "te") {
+      currentLanguage = savedLanguage;
+    }
+  } catch (error) {
+    console.warn("Language preference could not be loaded.");
+  }
+
+  function updateLanguage(language) {
+    currentLanguage = language;
+
+    document.documentElement.lang =
+      language === "te" ? "te" : "en";
+
+    // Translate all elements with both language attributes
+    document.querySelectorAll("[data-en][data-te]").forEach(element => {
+      element.textContent = element.getAttribute(
+        language === "te" ? "data-te" : "data-en"
+      );
+    });
+
+    // Translate input placeholders
+    document.querySelectorAll("[data-placeholder-en][data-placeholder-te]").forEach(element => {
+      element.placeholder = element.getAttribute(
+        language === "te"
+          ? "data-placeholder-te"
+          : "data-placeholder-en"
+      );
+    });
+
+    languageButton.textContent =
+      language === "en" ? "తెలుగు" : "English";
+
+    // Close mobile menu after language change
+    navLinks.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+
+    try {
+      localStorage.setItem("flourMillLanguage", language);
+    } catch (error) {
+      console.warn("Language preference could not be saved.");
+    }
+  }
+
+  languageButton.addEventListener("click", function () {
+    updateLanguage(currentLanguage === "en" ? "te" : "en");
+  });
+
+  // Mobile navigation
+  menuButton.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", function () {
+      navLinks.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // WhatsApp enquiry form
+  enquiryForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const name = document.getElementById("customerName").value.trim();
+    const phone = document.getElementById("customerPhone").value.trim();
+    const service = document.getElementById("customerService").value;
+    const message = document.getElementById("customerMessage").value.trim();
+
+    if (!name || !phone || !service) {
+      alert(
+        currentLanguage === "te"
+          ? "దయచేసి అవసరమైన వివరాలను నమోదు చేయండి."
+          : "Please enter all required details."
+      );
+      return;
+    }
+
+    const phoneDigits = phone.replace(/[\s()+-]/g, "");
+
+    if (!/^\d{10,15}$/.test(phoneDigits)) {
+      alert(
+        currentLanguage === "te"
+          ? "దయచేసి సరైన ఫోన్ నంబర్ నమోదు చేయండి."
+          : "Please enter a valid phone number."
+      );
+      return;
+    }
+
+    const serviceText =
+      document.getElementById("customerService")
+        .selectedOptions[0].textContent;
+
+    const heading = currentLanguage === "te"
+      ? "ఫ్లవర్ మిల్ గణపవరం - విచారణ"
+      : "Flour Mill Ganapavaram - Enquiry";
+
+    const text =
+      heading + "\n" +
+      (currentLanguage === "te" ? "పేరు: " : "Name: ") + name + "\n" +
+      (currentLanguage === "te" ? "ఫోన్: " : "Phone: ") + phone + "\n" +
+      (currentLanguage === "te" ? "సేవ: " : "Service: ") + serviceText + "\n" +
+      (currentLanguage === "te" ? "వివరాలు: " : "Details: ") +
+      (message || "-");
+
+    const whatsappURL =
+      "https://wa.me/916305335611?text=" +
+      encodeURIComponent(text);
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+  });
+
+  // Current year
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  // Apply selected language when page loads
+  updateLanguage(currentLanguage);
+
+})();
+</script>
+
+</body>
+</html>
