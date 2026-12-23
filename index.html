@@ -497,6 +497,27 @@ footer .footer-links{
 }
 </style>
 </head>
+ 
+<script>
+let currentLanguage = "en";
+
+function changeLanguage() {
+  currentLanguage = currentLanguage === "en" ? "te" : "en";
+
+  document.documentElement.lang =
+    currentLanguage === "te" ? "te" : "en";
+
+  document.querySelectorAll("[data-en][data-te]").forEach(element => {
+    element.textContent = element.getAttribute(
+      currentLanguage === "en" ? "data-en" : "data-te"
+    );
+  });
+
+  document.querySelector(".lang-btn").textContent =
+    currentLanguage === "en" ? "తెలుగు" : "English";
+}
+</script>
+
 
 <body>
 
